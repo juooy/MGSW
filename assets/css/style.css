@@ -501,3 +501,8 @@ a:hover { color: var(--accent); }
   .nav-links { gap: var(--space-3); }
   .card-grid { grid-template-columns: 1fr; }
 }
+
+/* 표 — 개인정보처리방침 위탁 목록 등 */
+main table { width: 100%; border-collapse: collapse; margin: var(--space-4) 0; font-size: 0.95em; display: block; overflow-x: auto; }
+main th, main td { border: 1px solid var(--border-strong); padding: var(--space-2); text-align: left; vertical-align: top; }
+main th { background: var(--surface-alt); }
