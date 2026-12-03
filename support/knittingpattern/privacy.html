@@ -24,7 +24,7 @@
 
     <main class="container">
       <h1>뜨개 도안 개인정보처리방침</h1>
-      <p class="meta">시행일: 2026년 11월 24일 · <a href="#en">English</a></p>
+      <p class="meta">시행일: 2026년 12월 4일(개정, 이전 시행일 2026년 11월 24일) · <a href="#en">English</a></p>
 
       <p>
         MariGoldSoftWare(이하 &ldquo;개발자&rdquo;)는 「뜨개 도안」 앱(Android&middot;iOS
@@ -36,9 +36,9 @@
       <h2>한 줄 요약</h2>
       <p>
         <strong>프로젝트&middot;도안&middot;사진&middot;실 보관함은 이용자의 기기 안에만 저장됩니다.</strong>
-        회원가입이 없고, 광고&middot;분석 SDK 도 없습니다. 개발자에게 전송되는 것은
+        회원가입과 광고가 없습니다. 개발자에게 전송되는 것은
         이용자가 직접 보낸 <strong>&ldquo;수정 요청&rdquo;</strong>뿐이며, 여기에는 이름&middot;이메일&middot;연락처가
-        포함되지 않습니다.
+        포함되지 않습니다. 사진 속 주인공 인식은 기기 안에서 처리하며, Android 버전은 이때 Google ML Kit가 Google에 성능&middot;사용 통계를 보냅니다(4항).
       </p>
 
       <h2>1. 기기 안에만 저장하는 정보</h2>
@@ -70,46 +70,54 @@
         <li>전송 과정에서 Google 이 IP 주소 등 접속 기록을 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고해 주세요.</li>
       </ul>
 
-      <h2>4. 앱 권한</h2>
+      <h2>4. 사진 속 주인공 자동 인식</h2>
       <ul>
-        <li><strong>카메라</strong> — 도안이나 실을 사진으로 가져올 때만 사용합니다(선택). 찍은 사진은 기기에 저장됩니다.</li>
-        <li><strong>인터넷(INTERNET)</strong> — 수정 요청 전송에만 사용합니다.</li>
+        <li>배색 차트를 만들 때 사진 속 주인공을 찾아 배경을 한 가지 색으로 바꾸는 기능이 있습니다. <strong>사진과 인식 결과는 기기 안에서만 처리</strong>되며 개발자나 외부 서버로 전송되지 않습니다.</li>
+        <li><strong>Android</strong> — Google ML Kit(Google Play 서비스)를 사용합니다. ML Kit는 기능 개선과 오류 진단을 위해 성능&middot;사용 통계(기기 모델&middot;운영체제 버전, 앱 버전, 설치별 식별자, 처리 시간, 오류 코드 등)를 HTTPS로 암호화해 Google에 보냅니다. 이 정보는 개발자에게 전달되지 않습니다. 수집 항목은 <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit 데이터 공개 페이지</a>에서 확인할 수 있습니다. 처음 사용할 때 인식 모델을 Google Play 서비스에서 내려받습니다.</li>
+        <li><strong>iOS</strong> — 기기에 내장된 Apple Vision 기능으로 처리합니다.</li>
+        <li><strong>웹 버전</strong> — 앱이 함께 제공하는 인식 모델로 브라우저 안에서 처리하며, 이 기능을 위해 외부로 보내는 요청은 없습니다.</li>
       </ul>
 
-      <h2>5. 백업 및 복원</h2>
+      <h2>5. 앱 권한</h2>
+      <ul>
+        <li><strong>카메라</strong> — 도안이나 실을 사진으로 가져올 때만 사용합니다(선택). 찍은 사진은 기기에 저장됩니다.</li>
+        <li><strong>인터넷(INTERNET)&middot;네트워크 상태(ACCESS_NETWORK_STATE)</strong> — 수정 요청 전송, 그리고 Android에서 Google Play 서비스가 주인공 인식 모델을 내려받고 ML Kit 통계를 보낼 때 사용합니다(4항).</li>
+      </ul>
+
+      <h2>6. 백업 및 복원</h2>
       <ul>
         <li>백업 기능은 이용자가 <strong>직접 선택한 위치</strong>에 앱 데이터를 파일로 저장합니다. 가져오기는 이용자가 고른 백업 파일을 읽어 기기 내 데이터와 합칩니다.</li>
         <li>백업 파일은 개발자에게 전송되지 않습니다. 저장 위치로 클라우드 앱을 선택한 경우 해당 서비스의 개인정보처리방침이 적용됩니다.</li>
       </ul>
 
-      <h2>6. 제3자 제공</h2>
+      <h2>7. 제3자 제공</h2>
       <p>개발자는 받은 정보를 제3자에게 제공하지 않습니다. 단, 법령에 따른 요청이 있는 경우는 예외로 합니다.</p>
 
-      <h2>7. 데이터 삭제와 이용자의 권리</h2>
+      <h2>8. 데이터 삭제와 이용자의 권리</h2>
       <ul>
         <li>앱을 삭제하면 기기 내 앱 데이터가 함께 삭제됩니다(웹 버전은 브라우저의 사이트 데이터를 지우면 삭제됩니다). 이용자가 따로 저장한 백업 파일은 이용자가 직접 삭제할 수 있습니다.</li>
         <li>수정 요청에는 개인 식별 정보가 없어 보낸 사람을 특정할 수 없습니다. 보낸 글의 삭제를 원하시면 보낸 시각과 내용을 적어 아래 연락처로 요청해 주세요. 찾아서 삭제합니다.</li>
       </ul>
 
-      <h2>8. 아동의 개인정보</h2>
+      <h2>9. 아동의 개인정보</h2>
       <p>앱은 나이를 확인하지 않으며, 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 
-      <h2>9. 처리방침 변경</h2>
+      <h2>10. 처리방침 변경</h2>
       <p>데이터 처리가 바뀌는 경우 앱 내 고지 및 본 문서 갱신을 통해 시행일과 함께 미리 안내합니다.</p>
 
-      <h2>10. 개인정보 보호책임자 / 문의처</h2>
+      <h2>11. 개인정보 보호책임자 / 문의처</h2>
       <ul>
         <li>개인정보 보호책임자: MGSW</li>
         <li>연락처: <a href="mailto:cs.sw.mg@gmail.com">cs.sw.mg@gmail.com</a></li>
       </ul>
 
-      <p class="meta">시행일: 2026년 11월 24일</p>
+      <p class="meta">시행일: 2026년 12월 4일</p>
 
       <hr />
 
       <section id="en" lang="en">
         <h1>Privacy Policy — 뜨개 도안 (Knitting Pattern)</h1>
-        <p class="meta">Effective: 2026-11-24</p>
+        <p class="meta">Effective: 2026-12-04 (revised; previously 2026-11-24)</p>
 
         <p>
           This Privacy Policy applies to the <strong>뜨개 도안</strong> app
@@ -141,28 +149,36 @@
           <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
         </p>
 
-        <h2>4. Permissions</h2>
+        <h2>4. Subject detection in photos</h2>
         <ul>
-          <li><strong>Camera</strong> — only to import a pattern or yarn by photo (optional). Photos are stored on the device.</li>
-          <li><strong>INTERNET</strong> — only to send correction requests.</li>
+          <li>When you make a colorwork chart, the app can find the subject of a photo and turn the background into a single color. <strong>Photos and detection results are processed only on your device</strong> and are never sent to the developer or any external server.</li>
+          <li><strong>Android</strong> — uses Google ML Kit (Google Play services). ML Kit sends performance and usage statistics (device model and OS version, app version, a per-installation identifier, processing time, error codes, etc.) to Google over HTTPS to improve the feature and diagnose errors. This data is not passed to the developer. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit data disclosure</a> for the full list. The detection model is downloaded from Google Play services on first use.</li>
+          <li><strong>iOS</strong> — processed by Apple's built-in Vision framework.</li>
+          <li><strong>Web</strong> — processed in your browser with a model served by the app; this feature makes no external requests.</li>
         </ul>
 
-        <h2>5. Backup and restore</h2>
+        <h2>5. Permissions</h2>
+        <ul>
+          <li><strong>Camera</strong> — only to import a pattern or yarn by photo (optional). Photos are stored on the device.</li>
+          <li><strong>INTERNET / ACCESS_NETWORK_STATE</strong> — to send correction requests and, on Android, for Google Play services to download the subject detection model and send ML Kit statistics (section 4).</li>
+        </ul>
+
+        <h2>6. Backup and restore</h2>
         <p>Backups are saved to a location you choose and are never sent to the developer. If you choose a cloud storage app, that service's privacy policy applies.</p>
 
-        <h2>6. Third parties</h2>
+        <h2>7. Third parties</h2>
         <p>The developer does not share received data with third parties, except where required by law.</p>
 
-        <h2>7. Deletion and your rights</h2>
+        <h2>8. Deletion and your rights</h2>
         <p>Uninstalling the app (or clearing site data on the web) deletes on-device data. Correction requests carry no identity, so we cannot tell who sent them; to have one deleted, email us the time sent and the text and we will find and delete it.</p>
 
-        <h2>8. Children</h2>
+        <h2>9. Children</h2>
         <p>The app does not check age and does not knowingly collect personal data from children under 14.</p>
 
-        <h2>9. Changes</h2>
+        <h2>10. Changes</h2>
         <p>If data handling changes, we will announce it in the app and in this document, with a new effective date, in advance.</p>
 
-        <h2>10. Contact</h2>
+        <h2>11. Contact</h2>
         <p>Privacy officer: MGSW<br />Privacy inquiries: <a href="mailto:cs.sw.mg@gmail.com">cs.sw.mg@gmail.com</a></p>
       </section>
     </main>
