@@ -407,9 +407,21 @@ a:hover { color: var(--accent); }
 
 .item-list li:last-child { border-bottom: 0; }
 
-.item-list h3 {
+.item-list h3,
+.item-list h4 {
   margin: 0 0 var(--space-1);
   font-size: var(--fs-base);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+#privacy-policies {
+  scroll-margin-top: calc(var(--header-h) + var(--space-4));
+}
+
+.privacy-category {
+  margin-top: var(--space-8);
+  margin-bottom: var(--space-4);
 }
 
 .item-list .meta {
@@ -440,6 +452,13 @@ a:hover { color: var(--accent); }
 }
 
 /* 버튼 */
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
 .btn {
   display: inline-block;
   background: var(--accent);
@@ -495,9 +514,15 @@ a:hover { color: var(--accent); }
   }
   main.container { padding-top: var(--space-6); }
   .hero { padding: var(--space-6) var(--space-3); }
+  #privacy-policies { scroll-margin-top: calc(var(--header-h) + var(--space-8)); }
 }
 
 @media (max-width: 480px) {
   .nav-links { gap: var(--space-3); }
   .card-grid { grid-template-columns: 1fr; }
 }
+
+/* 표 — 개인정보처리방침 위탁 목록 등 */
+main table { width: 100%; border-collapse: collapse; margin: var(--space-4) 0; font-size: 0.95em; display: block; overflow-x: auto; }
+main th, main td { border: 1px solid var(--border-strong); padding: var(--space-2); text-align: left; vertical-align: top; }
+main th { background: var(--surface-alt); }
