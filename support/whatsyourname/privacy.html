@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>너의 세례명은 개인정보처리방침 — MariGoldSoftWare</title>
+    <meta name="description" content="너의 세례명은 앱 개인정보처리방침" />
+    <link rel="icon" href="../../assets/img/logo-mark.png" />
+    <link rel="stylesheet" href="../../assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container">
+        <a class="brand" href="../../index.html"><img src="../../assets/img/logo-mark.png" alt="" /><span>MariGoldSoftWare</span></a>
+        <ul class="nav-links">
+          <li><a href="../../products/">제품</a></li>
+          <li><a href="../../blog/">블로그</a></li>
+          <li><a href="../" aria-current="page">지원</a></li>
+          <li><a href="../../about/">회사 소개</a></li>
+          <li><a href="../../contact.html">문의</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <p><a href="#en">English</a></p>
+      <h1>너의 세례명은 개인정보처리방침</h1>
+      <p class="meta">시행일: 2026년 12월 27일</p>
+      <p>MariGoldSoftWare(이하 &ldquo;개발자&rdquo;)는 「너의 세례명은 - 세례명 찾기」 앱(Android, iOS)이 어떤 정보를 다루는지 이 방침으로 알려 드립니다.</p>
+
+      <h2>한 줄 요약</h2>
+      <p>회원가입이 없고 이름, 전화번호, 이메일을 묻지 않습니다. 다만 앱은 <strong>익명 계정 번호</strong>를 만들고, <strong>광고</strong>와 <strong>이용 통계, 오류 기록</strong>을 위해 일부 정보를 Google에 보냅니다. 잘못된 정보를 신고하면 <strong>고른 항목</strong>이 개발자에게 전달됩니다.</p>
+
+      <h2>1. 처리 목적</h2>
+      <ul>
+        <li>익명 계정: 서버 자료 접근과 신고 접수 권한 확인</li>
+        <li>신고 내용: 잘못된 성인 정보 수정</li>
+        <li>이용 통계, 오류 기록, 성능 정보(Android): 오류 수정과 앱 개선</li>
+        <li>광고: 광고 제공, 측정, 부정 이용 방지</li>
+      </ul>
+
+      <h2>2. 처리하는 항목</h2>
+      <ul>
+        <li><strong>익명 계정 (Firebase Authentication, Android&middot;iOS)</strong>: 앱을 처음 열 때 자동으로 만들어지는 익명 계정 번호, IP 주소, 앱&middot;기기 종류 정보</li>
+        <li><strong>잘못된 정보 신고 (Cloud Firestore, Android&middot;iOS)</strong>: 성인 번호와 이름, 틀렸다고 고른 항목, 앱 언어, 운영체제 종류, 앱 버전, 보낸 시각. 신고 기록에는 익명 계정 번호를 저장하지 않습니다. 직접 글을 쓰는 칸은 없습니다.</li>
+        <li><strong>이용 통계 (Google Analytics, Android)</strong>: 본 화면, 광고 표시 여부, 이야기&middot;영상 링크를 연 성인 이름, 앱 언어, 앱 설치 식별자, 기기 정보, IP 주소로 추정한 대략적인 위치. 광고 ID는 수집하지 않도록 설정했습니다.</li>
+        <li><strong>오류와 성능 (Firebase Crashlytics, Performance Monitoring, Android)</strong>: 비정상 종료 기록, 당시 앱 상태, 앱 설치 식별자, 기기 정보, 성능 수치, IP 주소</li>
+        <li><strong>광고 (Google AdMob, Android&middot;iOS)</strong>: IP 주소(대략적인 위치 추정에 쓰일 수 있음), 기기 식별자(Android는 광고 ID 포함), 앱 이용과 광고 상호작용, 진단 정보</li>
+        <li><strong>자료 내려받기 (Firebase Hosting)</strong>: 성인 자료를 받을 때의 IP 주소</li>
+      </ul>
+      <p>앱에서 찾아본 이름과 날짜는 개발자에게 보내지 않습니다.</p>
+
+      <h2>3. 기기에 저장하는 정보</h2>
+      <p>Android 앱은 첫 실행 때 태어난 해를 한 번 묻습니다. 어린이에게 맞는 광고 설정을 적용하기 위해서입니다. 태어난 해는 기기에 저장하고 개발자에게 보내지 않습니다. 광고 요청에는 태어난 해 대신 아동 대상 여부만 표시합니다. 뽑기 횟수 같은 앱 사용 상태도 기기에 저장합니다.</p>
+      <p>기기의 백업 기능을 켜 두면 이 정보가 이용자 본인의 Google 또는 Apple 백업에 포함될 수 있습니다. 앱을 삭제하면 기기에 저장된 정보도 지워집니다.</p>
+
+      <h2>4. 보유 기간과 파기</h2>
+      <ul>
+        <li>신고 내용: 처리를 마치면 삭제합니다. 접수 후 1년이 지난 신고는 처리 여부와 관계없이 삭제 대상으로 보고, 개발자가 신고 목록을 점검할 때 삭제합니다.</li>
+        <li>익명 계정 번호: 서비스 운영 기간 동안 보관합니다. 로그인 때의 IP 주소는 Google이 몇 주간 보관합니다.</li>
+        <li>비정상 종료 기록: 90일</li>
+        <li>성능 정보: IP 주소와 연결된 기록은 30일, 설치 식별자와 연결된 기록은 60일</li>
+        <li>이용 통계와 광고 정보: Google의 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">개인정보처리방침</a>에 따릅니다.</li>
+      </ul>
+      <p>전자 파일은 복구할 수 없는 방법으로 삭제합니다.</p>
+
+      <h2>5. 처리 위탁, 제3자 제공, 국외 이전</h2>
+      <p>인증, 신고 저장, 통계, 오류 기록은 Google(Firebase)에 맡겨 처리합니다. 광고 정보는 Google AdMob이 광고 제공을 위해 처리하며, AdMob을 통해 연결된 광고 사업자에게 전달될 수 있습니다. 그 밖에는 개인정보를 제3자에게 제공하지 않습니다.</p>
+      <ul>
+        <li>이전받는 자: Google LLC (문의: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>)</li>
+        <li>이전 국가: 미국 등 Google 서버가 있는 국가</li>
+        <li>이전 시기와 방법: 앱을 이용할 때 암호화된 통신으로 전송</li>
+        <li>이전 항목과 목적: 위 1항과 2항</li>
+        <li>보유 기간: 위 4항</li>
+        <li>거부 방법: 앱 이용을 중단하고 삭제하면 더 이상 이전되지 않습니다. Android 광고 ID는 아래 6항의 방법으로 끌 수 있습니다.</li>
+      </ul>
+
+      <h2>6. 광고와 선택권</h2>
+      <p>Android에서는 어린이와 나이를 알 수 없는 이용자의 광고 요청을 아동 대상으로 표시하고, 모든 이용자에게 전체 이용가(G) 등급 광고만 요청합니다.</p>
+      <ul>
+        <li>Android: 설정 &gt; Google &gt; 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+        <li>iOS: 앱이 추적 허용을 요청하지 않으므로 광고 식별자(IDFA)를 사용하지 않습니다.</li>
+      </ul>
+
+      <h2>7. 이용자의 권리</h2>
+      <p>개인정보의 열람, 정정, 삭제, 처리 정지를 아래 문의처로 요청할 수 있습니다. 14세 미만 어린이의 보호자도 요청할 수 있습니다. 신고 기록에는 보낸 사람을 알 수 있는 정보가 없으므로, 특정 신고를 찾으려면 성인 이름과 보낸 시각을 함께 알려 주세요.</p>
+
+      <h2>8. 민감정보</h2>
+      <p>종교를 묻거나 기록하지 않으며, 주민등록번호 등 고유식별정보를 처리하지 않습니다.</p>
+
+      <h2>9. 안전성 확보 조치</h2>
+      <p>전송 구간을 암호화합니다. 신고 내용은 앱에서 읽을 수 없고 개발자만 볼 수 있도록 접근을 제한합니다.</p>
+
+      <h2>10. 앱 권한 (Android)</h2>
+      <ul>
+        <li>인터넷, 네트워크 상태: 성인 자료, 광고, 신고 전송</li>
+        <li>알림: 오늘의 성인 알림 (선택)</li>
+        <li>시작할 때 실행: 기기를 다시 켠 뒤 알림 예약 복원</li>
+        <li>광고 ID: 광고 제공</li>
+      </ul>
+
+      <h2>11. 개인정보 보호 담당 부서</h2>
+      <ul>
+        <li>담당 부서: MariGoldSoftWare 고객 문의</li>
+        <li>연락처: <a href="mailto:cs.sw.mg@gmail.com">cs.sw.mg@gmail.com</a></li>
+      </ul>
+
+      <h2>12. 방침의 변경</h2>
+      <p>방침이 바뀌면 이 페이지에 알립니다. 이용자에게 불리한 변경은 시행 7일 전까지 알립니다.</p>
+
+      <h2>13. 신고&middot;상담 기관</h2>
+      <ul>
+        <li>개인정보침해신고센터 (<a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">privacy.kisa.or.kr</a>, 118)</li>
+        <li>개인정보보호위원회 (<a href="https://www.pipc.go.kr" target="_blank" rel="noopener">www.pipc.go.kr</a>)</li>
+      </ul>
+
+      <section id="en" lang="en" style="margin-top: 64px;">
+        <h1>WhatsYourName: Baptismal Name &mdash; Privacy Policy</h1>
+        <p class="meta">Effective: December 27, 2026</p>
+        <p>This policy explains what the app (Android and iOS) handles. The developer is MariGoldSoftWare.</p>
+
+        <h2>Summary</h2>
+        <p>There is no sign-up, and we do not ask for your name, phone number or email. The app creates an <strong>anonymous account ID</strong> and sends some data to Google for <strong>ads</strong>, <strong>usage statistics and crash logs</strong>. If you report wrong information, <strong>the item you chose</strong> is sent to us.</p>
+
+        <h2>What is processed, and why</h2>
+        <ul>
+          <li><strong>Anonymous account (Firebase Authentication, Android and iOS)</strong>: an account ID created when you first open the app, IP address, and app and device type. Used to control access to our server.</li>
+          <li><strong>Wrong-information reports (Cloud Firestore, Android and iOS)</strong>: the saint&rsquo;s ID and name, the item you chose, app language, operating system, app version and time sent. Used to correct saint data. The report does not store your account ID, and there is no free-text field.</li>
+          <li><strong>Usage statistics (Google Analytics, Android)</strong>: screens viewed, whether ads were shown, the saint whose story or video link you opened, app language, an app installation identifier, device information and approximate location estimated from the IP address. Advertising ID collection is turned off for Analytics.</li>
+          <li><strong>Crashes and performance (Firebase Crashlytics and Performance Monitoring, Android)</strong>: crash logs, app state, an installation identifier, device information, performance figures and IP address. Used to fix and improve the app.</li>
+          <li><strong>Ads (Google AdMob, Android and iOS)</strong>: IP address (may be used to estimate general location), device identifiers (including the advertising ID on Android), app and ad interactions, and diagnostics. Used for advertising, measurement and fraud prevention.</li>
+          <li><strong>Data download (Firebase Hosting)</strong>: IP address when the app downloads saint data.</li>
+        </ul>
+        <p>Names and dates you look up in the app are not sent to us.</p>
+
+        <h2>Stored on your device</h2>
+        <p>On first launch the Android app asks for your birth year once, to apply ad settings suitable for children. It is stored on the device and is not sent to us. Ad requests carry only whether they are child-directed, not the birth year. App state such as your draw count is also stored on the device. If device backup is on, this data may be included in your own Google or Apple backup. Deleting the app removes it from the device.</p>
+
+        <h2>Retention</h2>
+        <ul>
+          <li>Reports: deleted once handled. Reports older than one year are due for deletion whether handled or not, and are deleted when we review the report list.</li>
+          <li>Anonymous account ID: kept while the service operates. Google keeps sign-in IP addresses for a few weeks.</li>
+          <li>Crash logs: 90 days. Performance data: 30 days when linked to an IP address, 60 days when linked to an installation.</li>
+          <li>Usage statistics and ad data: see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>Sharing and international transfer</h2>
+        <p>Google LLC processes authentication, reports, statistics and crash logs on our behalf (Firebase), and processes ad data through AdMob, which may pass it to connected ad providers. Data is sent over encrypted connections and may be processed in the United States and other countries where Google operates. We do not otherwise share personal data. To stop the transfer, stop using the app and delete it.</p>
+
+        <h2>Children and ad choices</h2>
+        <p>On Android, ad requests from children and from users of unknown age are marked child-directed, and only G-rated ads are requested for everyone. You can reset or delete the advertising ID in Android Settings &gt; Google &gt; Ads. The iOS app does not ask for tracking permission, so it does not use the advertising identifier (IDFA).</p>
+
+        <h2>Your rights and contact</h2>
+        <p>You, or the guardian of a child, can ask us to access, correct, delete or stop processing personal data. Reports contain nothing that identifies the sender, so please include the saint&rsquo;s name and the time sent. Contact: MariGoldSoftWare customer support, <a href="mailto:cs.sw.mg@gmail.com">cs.sw.mg@gmail.com</a>.</p>
+        <p>We announce changes on this page, and at least 7 days in advance if they are unfavorable to you.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 MariGoldSoftWare (엠지에스더블유). All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
