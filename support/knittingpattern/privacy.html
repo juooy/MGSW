@@ -24,7 +24,7 @@
 
     <main class="container">
       <h1>뜨개 도안 개인정보처리방침</h1>
-      <p class="meta">시행일: 2026년 12월 29일(개정, 이전 시행일 2026년 12월 6일) · <a href="#en">English</a></p>
+      <p class="meta">시행일: 2026년 12월 31일(개정, 이전 시행일 2026년 12월 29일) · <a href="#en">English</a></p>
 
       <p>
         MariGoldSoftWare(이하 &ldquo;개발자&rdquo;)는 「뜨개 도안」 앱(Android&middot;iOS
@@ -35,16 +35,17 @@
 
       <h2>한 줄 요약</h2>
       <p>
-        <strong>프로젝트&middot;도안&middot;사진&middot;실 보관함은 이용자의 기기에 저장되며 개발자에게 전송되지 않습니다.</strong>
+        <strong>프로젝트&middot;도안&middot;사진&middot;실과 바늘 보관함은 이용자의 기기에 저장되며 개발자에게 전송되지 않습니다.</strong>
         회원가입과 광고가 없습니다. 개발자에게 전송되는 것은
         이용자가 직접 보낸 <strong>&ldquo;수정 요청&rdquo;과 도안 아이디어</strong>뿐이며, 여기에는 이름&middot;이메일&middot;연락처가
-        포함되지 않습니다. 사진 속 주인공 인식은 기기 안에서 처리하며, Android 버전은 이때 Google ML Kit가 Google에 성능&middot;사용 통계를 보냅니다(4항).
+        포함되지 않습니다. 사진 속 주인공 인식과 실 라벨&middot;바늘 포장 글자 읽기는 기기 안에서 처리하며, Android 버전은 이때 Google ML Kit가 Google에 성능&middot;사용 통계를 보냅니다(4항).
       </p>
 
       <h2>1. 기기 안에만 저장하는 정보</h2>
       <ul>
-        <li>프로젝트, 카운터&middot;타이머 기록, 가져온 도안 파일(PDF&middot;사진), 직접 만든 배색 차트, 실 보관함과 실 사진은 <strong>이용자의 기기 내부에만</strong> 저장됩니다. 웹 버전은 브라우저의 사이트 저장공간에 저장됩니다.</li>
+        <li>프로젝트, 카운터&middot;타이머 기록, 가져온 도안 파일(PDF&middot;사진), 직접 만든 배색 차트, 작품 사진과 메모, 실&middot;바늘 보관함과 실 사진은 <strong>이용자의 기기 내부에만</strong> 저장됩니다. 웹 버전은 브라우저의 사이트 저장공간에 저장됩니다.</li>
         <li>이 정보는 개발자에게 전송되지 않습니다.</li>
+        <li>작품 PDF는 기기 안에서 만들어 이용자가 고른 위치에 저장합니다. 개발자에게 전송되지 않습니다.</li>
         <li>Android 기기에서 Google 백업이 켜져 있으면, Android 시스템이 앱 데이터를 이용자의 Google 계정(Google Drive)에 백업할 수 있습니다. 이 백업은 이용자 본인의 계정에 저장되며 개발자는 볼 수 없습니다. 기기 설정의 &lsquo;Google 백업&rsquo;에서 끌 수 있습니다.</li>
       </ul>
 
@@ -71,17 +72,25 @@
         <li>전송 과정에서 Google 이 IP 주소 등 접속 기록을 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고해 주세요.</li>
       </ul>
 
-      <h2>4. 사진 속 주인공 자동 인식</h2>
+      <h2>4. 사진 속 주인공 인식과 글자 읽기</h2>
+      <h3>주인공 자동 인식</h3>
       <ul>
         <li>배색 차트를 만들 때 사진 속 주인공을 찾아 배경을 한 가지 색으로 바꾸는 기능이 있습니다. <strong>사진과 인식 결과는 기기 안에서만 처리</strong>되며 개발자나 외부 서버로 전송되지 않습니다.</li>
-        <li><strong>Android</strong> — Google ML Kit(Google Play 서비스)를 사용합니다. ML Kit는 기능 개선과 오류 진단을 위해 성능&middot;사용 통계(기기 모델&middot;운영체제 버전, 앱 버전, 설치별 식별자, 처리 시간, 오류 코드 등)를 HTTPS로 암호화해 Google에 보냅니다. 이 정보는 개발자에게 전달되지 않습니다. 수집 항목은 <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit 데이터 공개 페이지</a>에서 확인할 수 있습니다. 처음 사용할 때 인식 모델을 Google Play 서비스에서 내려받습니다.</li>
+        <li><strong>Android</strong> — Google ML Kit(Google Play 서비스)를 사용합니다. ML Kit는 기능 개선과 오류 진단을 위해 성능&middot;사용 통계(기기 모델&middot;운영체제 버전, 앱 버전, 기기 식별자, 설치별 식별자, 처리 시간, 오류 코드 등)를 HTTPS로 암호화해 Google에 보냅니다. 이 정보는 개발자에게 전달되지 않습니다. 수집 항목은 <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit 데이터 공개 페이지</a>에서 확인할 수 있습니다. 처음 사용할 때 인식 모델을 Google Play 서비스에서 내려받습니다.</li>
         <li><strong>iOS</strong> — 기기에 내장된 Apple Vision 기능으로 처리합니다.</li>
         <li><strong>웹 버전</strong> — 앱이 함께 제공하는 인식 모델로 브라우저 안에서 처리하며, 이 기능을 위해 외부로 보내는 요청은 없습니다.</li>
+      </ul>
+      <h3>실 라벨과 바늘 포장 읽기</h3>
+      <ul>
+        <li>실 라벨이나 바늘 포장 사진에서 글자를 읽어 입력 칸을 채우는 기능이 있습니다. <strong>사진과 읽은 글자는 기기 안에서만 처리</strong>되며 개발자나 외부 서버로 전송되지 않습니다. 실 라벨 사진은 실 사진으로 기기에 저장되고, 바늘 포장 사진은 읽기만 하고 앱에 저장하지 않습니다.</li>
+        <li><strong>Android</strong> — 앱에 포함된 Google ML Kit를 사용합니다. 이때도 ML Kit가 성능&middot;사용 통계(기기 모델&middot;운영체제 버전, 앱 버전, 설치별 식별자, 처리 시간, 오류 코드 등)를 HTTPS로 암호화해 Google에 보냅니다. 이 정보는 개발자에게 전달되지 않습니다.</li>
+        <li><strong>iOS</strong> — 기기에 내장된 Apple Vision 기능으로 처리합니다.</li>
+        <li><strong>웹 버전</strong> — 실 라벨만 읽을 수 있습니다. 앱이 함께 제공하는 글자 인식 모델로 브라우저 안에서 처리하며, 사진과 읽은 글자를 외부로 보내지 않습니다.</li>
       </ul>
 
       <h2>5. 앱 권한</h2>
       <ul>
-        <li><strong>카메라</strong> — 도안&middot;실&middot;배색 차트용 사진을 찍을 때만 사용합니다(선택). 찍은 사진은 기기에 저장됩니다. Android에서는 기기의 카메라 앱을 불러 찍으므로 앱이 카메라 권한을 따로 요청하지 않습니다.</li>
+        <li><strong>카메라</strong> — 도안&middot;실&middot;바늘 포장&middot;작품&middot;배색 차트용 사진을 찍을 때만 사용합니다(선택). 찍은 사진은 개발자에게 전송되지 않습니다. Android에서는 기기의 카메라 앱을 불러 찍으므로 앱이 카메라 권한을 따로 요청하지 않습니다.</li>
         <li><strong>인터넷(INTERNET)&middot;네트워크 상태(ACCESS_NETWORK_STATE)</strong> — 수정 요청과 도안 아이디어 전송, 그리고 Android에서 Google Play 서비스가 주인공 인식 모델을 내려받고 ML Kit 통계를 보낼 때 사용합니다(4항).</li>
       </ul>
 
@@ -112,13 +121,13 @@
         <li>연락처: <a href="mailto:cs.sw.mg@gmail.com">cs.sw.mg@gmail.com</a></li>
       </ul>
 
-      <p class="meta">시행일: 2026년 12월 29일</p>
+      <p class="meta">시행일: 2026년 12월 31일</p>
 
       <hr />
 
       <section id="en" lang="en">
         <h1>Privacy Policy — 뜨개 도안 (Knitting Pattern)</h1>
-        <p class="meta">Effective: 2026-12-29 (revised; previously 2026-12-06)</p>
+        <p class="meta">Effective: 2026-12-31 (revised; previously 2026-12-29)</p>
 
         <p>
           This Privacy Policy applies to the <strong>뜨개 도안</strong> app
@@ -128,8 +137,9 @@
 
         <h2>1. Data stored only on your device</h2>
         <ul>
-          <li>Projects, counter/timer records, imported pattern files (PDF/photos), colorwork charts, and your yarn stash with photos are stored <strong>only on your device</strong> (in the browser's site storage for the web version).</li>
+          <li>Projects, counter/timer records, imported pattern files (PDF/photos), colorwork charts, project photos and notes, and your yarn and needle stash with yarn photos are stored <strong>only on your device</strong> (in the browser's site storage for the web version).</li>
           <li>This data is never sent to the developer.</li>
+          <li>Project PDFs are made on your device and saved to a location you choose. They are never sent to the developer.</li>
           <li>On Android, if Google backup is turned on, the Android system may back up app data to your own Google account (Google Drive). The developer cannot see this backup. You can turn it off in your device's Google backup settings.</li>
         </ul>
 
@@ -151,17 +161,25 @@
           <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
         </p>
 
-        <h2>4. Subject detection in photos</h2>
+        <h2>4. Subject detection and text reading in photos</h2>
+        <h3>Subject detection</h3>
         <ul>
           <li>When you make a colorwork chart, the app can find the subject of a photo and turn the background into a single color. <strong>Photos and detection results are processed only on your device</strong> and are never sent to the developer or any external server.</li>
-          <li><strong>Android</strong> — uses Google ML Kit (Google Play services). ML Kit sends performance and usage statistics (device model and OS version, app version, a per-installation identifier, processing time, error codes, etc.) to Google over HTTPS to improve the feature and diagnose errors. This data is not passed to the developer. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit data disclosure</a> for the full list. The detection model is downloaded from Google Play services on first use.</li>
+          <li><strong>Android</strong> — uses Google ML Kit (Google Play services). ML Kit sends performance and usage statistics (device model and OS version, app version, a device identifier, a per-installation identifier, processing time, error codes, etc.) to Google over HTTPS to improve the feature and diagnose errors. This data is not passed to the developer. See the <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit data disclosure</a> for the full list. The detection model is downloaded from Google Play services on first use.</li>
           <li><strong>iOS</strong> — processed by Apple's built-in Vision framework.</li>
           <li><strong>Web</strong> — processed in your browser with a model served by the app; this feature makes no external requests.</li>
+        </ul>
+        <h3>Reading yarn labels and needle packages</h3>
+        <ul>
+          <li>The app can read text from a photo of a yarn label or needle package to fill in the form. <strong>Photos and the text read from them are processed only on your device</strong> and are never sent to the developer or any external server. A yarn label photo is stored on the device as the yarn's photo; a needle package photo is only read and is not stored by the app.</li>
+          <li><strong>Android</strong> — uses Google ML Kit bundled with the app. ML Kit also sends performance and usage statistics here (device model and OS version, app version, a per-installation identifier, processing time, error codes, etc.) to Google over HTTPS. This data is not passed to the developer.</li>
+          <li><strong>iOS</strong> — processed by Apple's built-in Vision framework.</li>
+          <li><strong>Web</strong> — yarn labels only. Processed in your browser with a text recognition model served by the app; the photo and the text are not sent anywhere.</li>
         </ul>
 
         <h2>5. Permissions</h2>
         <ul>
-          <li><strong>Camera</strong> — only to take a photo for a pattern, yarn or colorwork chart (optional). Photos are stored on the device. On Android the device's camera app takes the photo, so the app does not request the camera permission itself.</li>
+          <li><strong>Camera</strong> — only to take a photo for a pattern, yarn, needle package, project or colorwork chart (optional). Photos are never sent to the developer. On Android the device's camera app takes the photo, so the app does not request the camera permission itself.</li>
           <li><strong>INTERNET / ACCESS_NETWORK_STATE</strong> — to send correction requests and pattern ideas and, on Android, for Google Play services to download the subject detection model and send ML Kit statistics (section 4).</li>
         </ul>
 
